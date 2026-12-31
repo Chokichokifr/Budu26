@@ -176,8 +176,8 @@ body{font-family:Quicksand,system-ui,sans-serif;color:#fff;background:radial-gra
 
 <section id="hero" class="screen hide">
   <h1 class="script" id="title" aria-label="Happy New Year"></h1>
-  <div class="love script">my love ♡</div>
-  <div class="years">2026 ✦ 2027</div>
+  <div class="love script">My Bubuu ♡</div>
+  <div class="years">2026 -> 2027</div>
   <svg class="city" id="city" viewBox="0 0 400 90" preserveAspectRatio="none"></svg>
   <div class="tap"><span>♡ tap anywhere ♡</span></div>
 </section>
@@ -187,7 +187,7 @@ body{font-family:Quicksand,system-ui,sans-serif;color:#fff;background:radial-gra
   <button class="back" id="back">✦ fireworks</button>
   <div class="wrap">
     <h2 class="script">Our 2026</h2>
-    <p class="sub">every month, a little bit of us</p>
+    <p class="sub">Every monthh's memoriessss</p>
     <div id="cards"></div>
     <div class="game">
       <h3 class="script">Play with me</h3>
@@ -224,26 +224,28 @@ body{font-family:Quicksand,system-ui,sans-serif;color:#fff;background:radial-gra
 
 // Write your letter between the two ` marks. New lines are kept.
 const LETTER = `My love,
-
-(write your letter here)
+Thisss yearrr has been so muchhh moreee greatt, and honestlyy this has been the best year of my life, it was because I have youu my lovee. I dontt knowww how to properlyy express duduki feelings
+but duduuu loves youu bohott jyada babyy, youre the sole factor in my life jiske wajeh se its worth livinggg despite all theseee problems like academic stress, family, goals etcc.
+Youu makeee mi, MI and i ammm soooooo gratefull to youu, just as this year passed I wanna pass every single year with youu my love, I wanna make suree I love you more and more and care for you every single day moree and moreee
+andd gett us through our rough phases aswell. In short I dont want a good year, all I want is youu and you'll make it good. Lets enter 2027 with ourr love and cherish all our goalss togetherrr and make ourselves better okiii? I loveee youu sooo much merii bacchi HAPPPYY NEWWW YEARRR ❤️🫂
 
 Yours ♡`;
 
 // Photos: put them in a folder called "photos", named 1.jpg to 12.jpg
 // Change each date and caption to your own.
 const MEMORIES = [
-  {date:"January 2026",   caption:"how our year began"},
-  {date:"February 2026",  caption:"a month full of love"},
-  {date:"March 2026",     caption:"little moments, big smiles"},
-  {date:"April 2026",     caption:"my favourite view was you"},
-  {date:"May 2026",       caption:"sunny days with you"},
-  {date:"June 2026",      caption:"the way you laughed"},
-  {date:"July 2026",      caption:"rain, talks and us"},
-  {date:"August 2026",    caption:"just being together"},
-  {date:"September 2026", caption:"you made it better"},
-  {date:"October 2026",   caption:"a memory I keep replaying"},
-  {date:"November 2026",  caption:"so grateful for you"},
-  {date:"December 2026",  caption:"and what a year it was"}
+  {date:"January 2026",   caption:"Our 2026 starttt"},
+  {date:"February 2026",  caption:"Bambooo First timee"},
+  {date:"March 2026",     caption:"First kissii "},
+  {date:"April 2026",     caption:"Pinkyy promisee"},
+  {date:"May 2026",       caption:"Dudu birthdayy tyssmmmm "},
+  {date:"June 2026",      caption:"TCC :)"},
+  {date:"July 2026",      caption:"Bubu's happiness hehehe"},
+  {date:"August 2026",    caption:"Noooodlepiee"},
+  {date:"September 2026", caption:"One of my besttt dayssss "},
+  {date:"October 2026",   caption:"Garbaaaaaa"},
+  {date:"November 2026",  caption:"hehehe buduu"},
+  {date:"December 2026",  caption:"Nightouttt hihi"}
 ];
 
 const CODE = "0401";
@@ -453,7 +455,7 @@ function press(k){
   setTimeout(()=>{
     if(typed===CODE){ unlocked=true; $("gate").classList.add("hide"); playEnvelope(); }
     else{
-      $("msg").textContent="hmm, not that one 🥺 try again";
+      $("msg").textContent="Yeee naii dusraaaa (hint: USS) ";
       $("dots").classList.add("shake");
       setTimeout(()=>$("dots").classList.remove("shake"),500);
     }
