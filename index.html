@@ -476,7 +476,7 @@ function showLetter(){
     out.textContent=chars.slice(0,++i).join("");
     if(follow) paper.scrollTop=paper.scrollHeight;
     if(i>=chars.length) clearInterval(typer);
-  },38);
+  },45);
   paper.onclick=()=>{ clearInterval(typer); out.textContent=LETTER; };
 }
 function playEnvelope(){
